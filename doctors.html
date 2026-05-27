@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors | Good Dental Clinic</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons & Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1a365d 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .doctor-profile-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            margin-bottom: 50px;
+        }
+
+        .doctor-profile-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            min-height: 400px;
+        }
+
+        .doctor-info-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .doctor-info-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .doctor-info-list i {
+            color: var(--primary-sky-blue);
+            margin-right: 15px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-tooth text-sky me-2"></i> Good Dental</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="doctors.html">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-none d-lg-block">
+                    <a href="appointment.html" class="btn btn-primary-custom">Book Appointment</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="text-white" data-aos="fade-up">Our Specialists</h1>
+            <p class="text-white-50 mt-3 mb-0" data-aos="fade-up" data-aos-delay="200">Meet the experts behind your
+                beautiful smile.</p>
+        </div>
+    </header>
+
+    <!-- Doctors Profiles -->
+    <section class="section-padding bg-light-alt">
+        <div class="container">
+
+            <!-- Dr Kazim Profile -->
+            <div class="doctor-profile-card" data-aos="fade-up">
+                <div class="row g-0">
+                    <div class="col-lg-5">
+                        <img src="assets/images/g-d-clinic.jpg" alt="Dr Kazim" class="doctor-profile-img">
+                    </div>
+                    <div class="col-lg-7 d-flex align-items-center">
+                        <div class="p-5">
+                            <h2 class="mb-1 text-navy">Dr. Kazim</h2>
+                            <h5 class="text-sky mb-4">Chief Dental Surgeon & Implantologist</h5>
+                            <p class="text-muted mb-4">Dr. Kazim brings over 15 years of exceptional clinical experience
+                                in comprehensive dentistry. He specializes in advanced dental implants, full mouth
+                                rehabilitations, and complex surgical extractions.</p>
+
+                            <ul class="doctor-info-list">
+                                <li><i class="fas fa-graduation-cap"></i>
+                                    <div><strong>Qualifications:</strong> BDS, MDS (Oral & Maxillofacial Surgery)</div>
+                                </li>
+                                <li><i class="fas fa-award"></i>
+                                    <div><strong>Experience:</strong> 15+ Years</div>
+                                </li>
+                                <li><i class="fas fa-star"></i>
+                                    <div><strong>Specialty:</strong> Dental Implants, Oral Surgery, Root Canals</div>
+                                </li>
+                            </ul>
+
+                            <a href="appointment.html" class="btn btn-primary-custom mt-3">Book Appointment with Dr.
+                                Kazim</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dr Ashwini Profile -->
+            <div class="doctor-profile-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="row g-0 flex-lg-row-reverse">
+                    <div class="col-lg-5">
+                        <img src="assets/images/g-d-clinic.jpg" alt="Dr Ashwini Shrivastava" class="doctor-profile-img">
+                    </div>
+                    <div class="col-lg-7 d-flex align-items-center">
+                        <div class="p-5">
+                            <h2 class="mb-1 text-navy">Dr. Ashwini Shrivastava</h2>
+                            <h5 class="text-sky mb-4">Senior Dental Specialist & Cosmetic Dentist</h5>
+                            <p class="text-muted mb-4">Dr. Ashwini is renowned for her gentle approach and aesthetic
+                                precision. She has a deep passion for cosmetic dentistry, transforming smiles through
+                                state-of-the-art procedures like veneers and aligners.</p>
+
+                            <ul class="doctor-info-list">
+                                <li><i class="fas fa-graduation-cap"></i>
+                                    <div><strong>Qualifications:</strong> BDS, MDS (Conservative Dentistry &
+                                        Endodontics)</div>
+                                </li>
+                                <li><i class="fas fa-award"></i>
+                                    <div><strong>Experience:</strong> 12+ Years</div>
+                                </li>
+                                <li><i class="fas fa-star"></i>
+                                    <div><strong>Specialty:</strong> Cosmetic Dentistry, Smile Designing, Painless RCT
+                                    </div>
+                                </li>
+                            </ul>
+
+                            <a href="appointment.html" class="btn btn-primary-custom mt-3">Book Appointment with Dr.
+                                Ashwini</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer snippet (reused) -->
+    <footer class="footer">
+        <div class="container text-center text-white-50">
+            <p class="mb-0">&copy; 2026 Good Dental Clinic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

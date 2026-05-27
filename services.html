@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Good Dental Clinic</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons & Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1a365d 100%);
+            color: white;
+            text-align: center;
+        }
+        .service-card-detailed {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.4s ease;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        .service-card-detailed::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: var(--primary-sky-blue);
+            transition: all 0.4s ease;
+            z-index: -1;
+        }
+        .service-card-detailed:hover::before {
+            height: 100%;
+        }
+        .service-card-detailed:hover * {
+            color: white !important;
+        }
+        .service-card-detailed:hover .service-icon {
+            background: rgba(255,255,255,0.2);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-tooth text-sky me-2"></i> Good Dental</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-none d-lg-block">
+                    <a href="appointment.html" class="btn btn-primary-custom">Book Appointment</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="text-white" data-aos="fade-up">Premium Dental Services</h1>
+            <p class="text-white-50 mt-3 mb-0" data-aos="fade-up" data-aos-delay="200">Comprehensive oral care tailored to your specific needs.</p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section class="section-padding bg-light-alt">
+        <div class="container">
+            <div class="row g-4">
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-magic"></i></div>
+                        <h4 class="text-navy mb-3">Teeth Whitening</h4>
+                        <p class="text-muted mb-4">Professional teeth whitening services for a brighter, more confident smile.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-band-aid"></i></div>
+                        <h4 class="text-navy mb-3">Bonding</h4>
+                        <p class="text-muted mb-4">Restore chipped or cracked teeth effectively with our high-quality dental bonding.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-stethoscope"></i></div>
+                        <h4 class="text-navy mb-3">Check-ups</h4>
+                        <p class="text-muted mb-4">Comprehensive dental exams and check-ups to maintain your optimal oral health.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-gem"></i></div>
+                        <h4 class="text-navy mb-3">Cosmetic Procedures</h4>
+                        <p class="text-muted mb-4">Advanced aesthetic treatments tailored to perfectly enhance and transform your smile.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-teeth-open"></i></div>
+                        <h4 class="text-navy mb-3">Dental Implants</h4>
+                        <p class="text-muted mb-4">Permanent, natural-looking tooth replacements that restore your full chewing ability.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-teeth"></i></div>
+                        <h4 class="text-navy mb-3">Dentures & Bridges</h4>
+                        <p class="text-muted mb-4">Reliable, custom-fitted solutions for replacing multiple missing teeth seamlessly.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-notes-medical"></i></div>
+                        <h4 class="text-navy mb-3">Emergency Care</h4>
+                        <p class="text-muted mb-4">Immediate attention and pain relief for severe toothaches or any dental trauma.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-tooth"></i></div>
+                        <h4 class="text-navy mb-3">Extractions</h4>
+                        <p class="text-muted mb-4">Safe, comfortable, and painless removal of problematic or wisdom teeth.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-fill-drip"></i></div>
+                        <h4 class="text-navy mb-3">Fillings & Sealants</h4>
+                        <p class="text-muted mb-4">Protect and repair your teeth from decay with durable, tooth-colored materials.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-bolt"></i></div>
+                        <h4 class="text-navy mb-3">Laser Dentistry</h4>
+                        <p class="text-muted mb-4">Advanced, minimally invasive laser treatments for precise and quick healing.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-shield-alt"></i></div>
+                        <h4 class="text-navy mb-3">Mouth Guards</h4>
+                        <p class="text-muted mb-4">Custom-fitted guards to protect your teeth during sports or from night grinding.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-laptop-medical"></i></div>
+                        <h4 class="text-navy mb-3">Online Booking</h4>
+                        <p class="text-muted mb-4">Fast and convenient online appointment scheduling with your preferred dentist.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-syringe"></i></div>
+                        <h4 class="text-navy mb-3">Oral Surgery</h4>
+                        <p class="text-muted mb-4">Expert surgical procedures for complex dental and maxillofacial issues.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-child"></i></div>
+                        <h4 class="text-navy mb-3">Paediatrics</h4>
+                        <p class="text-muted mb-4">Gentle, friendly, and specialized dental care to ensure your child's bright smile.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-tooth"></i></div>
+                        <h4 class="text-navy mb-3">Root Canals</h4>
+                        <p class="text-muted mb-4">Painless endodontic therapy to save severely decayed teeth and restore function.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-hands-wash"></i></div>
+                        <h4 class="text-navy mb-3">Teeth Cleaning</h4>
+                        <p class="text-muted mb-4">Professional deep cleaning to remove plaque, tartar, and prevent gum disease.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-shapes"></i></div>
+                        <h4 class="text-navy mb-3">Teeth Reshaping</h4>
+                        <p class="text-muted mb-4">Contour and perfectly reshape your teeth for a flawless and balanced look.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-detailed text-center">
+                        <div class="service-icon mx-auto"><i class="fas fa-x-ray"></i></div>
+                        <h4 class="text-navy mb-3">X-ray</h4>
+                        <p class="text-muted mb-4">Advanced digital imaging and radiography for accurate diagnosis and planning.</p>
+                        <a href="appointment.html" class="btn btn-outline-custom w-100">Book Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer snippet -->
+    <footer class="footer">
+        <div class="container text-center text-white-50">
+            <p class="mb-0">&copy; 2026 Good Dental Clinic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | Good Dental Clinic</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1a365d 100%);
+            color: white;
+            text-align: center;
+        }
+        .testimonial-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+            height: 100%;
+            position: relative;
+        }
+        .quote-icon {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            font-size: 3rem;
+            color: rgba(56, 182, 255, 0.2);
+        }
+        .stars {
+            color: #FFD700;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-tooth text-sky me-2"></i> Good Dental</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-none d-lg-block">
+                    <a href="appointment.html" class="btn btn-primary-custom">Book Appointment</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="text-white" data-aos="fade-up">Patient Reviews</h1>
+            <p class="text-white-50 mt-3 mb-0" data-aos="fade-up" data-aos-delay="200">See what our patients say about their experience.</p>
+        </div>
+    </header>
+
+    <section class="section-padding bg-light-alt">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-muted mb-4">"I had a completely painless root canal here. Dr. Kazim and his team are highly professional and the clinic is incredibly luxurious. Highly recommend!"</p>
+                        <div class="d-flex align-items-center">
+                            <div class="rounded-circle bg-sky text-white d-flex align-items-center justify-content-center fw-bold me-3" style="width: 50px; height: 50px;">JD</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">John Doe</h6>
+                                <small class="text-muted">Root Canal Patient</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-muted mb-4">"Dr. Ashwini completely transformed my smile with veneers. The process was smooth, and the results exceeded my expectations. Best clinic in the city!"</p>
+                        <div class="d-flex align-items-center">
+                            <div class="rounded-circle bg-sky text-white d-flex align-items-center justify-content-center fw-bold me-3" style="width: 50px; height: 50px;">SS</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Sarah Smith</h6>
+                                <small class="text-muted">Smile Design Patient</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-muted mb-4">"The hygiene standards here are top-notch. I brought my kids for a checkup and the staff was so friendly and accommodating. A wonderful experience."</p>
+                        <div class="d-flex align-items-center">
+                            <div class="rounded-circle bg-sky text-white d-flex align-items-center justify-content-center fw-bold me-3" style="width: 50px; height: 50px;">MJ</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Michael Johnson</h6>
+                                <small class="text-muted">Pediatric Patient</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="https://g.page/review" target="_blank" class="btn btn-outline-custom"><i class="fab fa-google me-2"></i> Leave a Google Review</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer mt-0">
+        <div class="container text-center text-white-50">
+            <p class="mb-0">&copy; 2026 Good Dental Clinic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
